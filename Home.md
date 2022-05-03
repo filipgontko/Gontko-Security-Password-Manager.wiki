@@ -1,13 +1,13 @@
 Welcome to the Gontko-Security-Password-Manager wiki!
 
 # Gontko Security Password Manager
-Password manager as a personal project to get better in coding and understanding cryptography.
+Password manager was created as a personal project to get better at coding and understanding cryptography.
 
 # Features
 * Encryption/Decryption for passwords storage (AES256)
   * combination of a master password, secret.key file and salt
 * Master key stored as a hash (SHA256) 
-  * combination of master password, master_secret.key file and salt
+  * combination of master password, master_secret.key file, and salt
 * Password generator 
 * Password strength meter
 * Check if a password has been pwned

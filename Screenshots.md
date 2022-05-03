@@ -1,1 +1,19 @@
 ## Beta version
+### Login screen
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/login.png)
+### Logged in screen
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/logged_in.png)
+### Add new credential
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/add_creds.png)
+### Password Strength
+#### Pwned and weak password
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/pwned_dialog.png)
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/weak_password.png)
+#### Strong password
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/strong_password.png)
+#### Generated password automatically copied to clipboard
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/clipboard.png)
+### Save edited credentials
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/save_dialog.png)
+### Remove credentials
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/delete_dialog.png)

@@ -1,3 +1,6 @@
+# Read me first!
+This application is by no means 100% secure. I am trying to use the technology to achieve as much security as I know to do. If you have any security concerns, feel free to start a discussion. I would be more than happy to improve the security. There are security concerns as with all applications and I will try to disclose here as many as I can. Keep in mind it is not exhaustive.
+
 # Authentication
 The user is given an option on the signup to choose either password-less authentication or default to the master key protection.
 ### Master key

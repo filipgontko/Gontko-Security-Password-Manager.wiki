@@ -6,7 +6,11 @@ The user is given an option on the signup to choose either password-less authent
 ### Master key
 The master key is a combination of the master password, key file, and a random salt. This key is then stored as a hash in the master table.
 ### Password-less
-TBD
+#### WIP
+Password-less authentication is using a one-time password via generating a QR code compatible with most authenticator apps.
+Tested authenticator apps that work:
+* Google Authenticator
+* Microsoft Authenticator
 
 # Cryptography
 ### Hashing

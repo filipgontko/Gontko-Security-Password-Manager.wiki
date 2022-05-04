@@ -13,7 +13,7 @@ TBD
 ### Memory protection
 * ChaCha20 (TBD)
 ### Secrets
-#### Secret Keys
+#### Secret keys
 Secrets used for hashing and encryption are stored via keyring. [Keyring](https://pypi.org/project/keyring/) is a python library that stores credentials securely in an encrypted file. This file uses the user's account login password for encryption. Thus, the file gets unlocked when the user is logged in to the workstation.
 #### Master key salt
 The salt for the master key is stored in a binary file that is currently unprotected.

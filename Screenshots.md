@@ -1,4 +1,8 @@
-## Beta version
+## Latest version
+### Signup screen
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/signup.png)
+### MFA Setup
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/mfa.png)
 ### Login screen
 ![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/login.png)
 ### Logged in screen
@@ -17,3 +21,7 @@
 ![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/save_dialog.png)
 ### Remove credentials
 ![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/delete_dialog.png)
+### Forgot Password
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/forgot_password.png)
+#### Reset Password Dialog
+![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/reset_pass.png)

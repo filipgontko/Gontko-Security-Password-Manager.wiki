@@ -21,7 +21,7 @@
 ![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/save_dialog.png)
 ### Remove credentials
 ![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/delete_dialog.png)
-### Forgot Password
+### Forgot password
 ![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/forgot_password.png)
-#### Reset Password Dialog
+#### Reset password dialog
 ![](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/screenshots/reset_pass.png)

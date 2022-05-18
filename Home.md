@@ -1,6 +1,6 @@
 Welcome to the Gontko-Security-Password-Manager wiki!
 
-![logo](https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/full-logo.png)
+<img src=https://github.com/filipgontko/Gontko-Security-Password-Manager/blob/main/images/full-logo.png  width="480">
 
 # Gontko Security Password Manager
 Password manager as a personal project to get better in coding and understanding cryptography.

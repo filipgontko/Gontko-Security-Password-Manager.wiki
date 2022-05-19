@@ -10,6 +10,8 @@ Password manager as a personal project to get better in coding and understanding
   * combination of a master password, secret key and salt
 * Master key stored as a hash (SHA-256) 
   * combination of master password, master secret key, username of currently logged-in user on a computer and salt
+* Password-less option
+  * Using authenticator code from mobile app instead of a master password (so you never forget master password)
 * Password generator 
 * Password strength meter
 * Check if password has been pwned

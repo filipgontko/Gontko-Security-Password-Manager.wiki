@@ -27,6 +27,6 @@ The salt for the master key is stored in a binary file that is currently unprote
 
 # Database protection
 ### Master table
-A master table is used only for the storage of the master key hash and the e-mail address of the user.
+A master table is used only for the storage of the master key hash and the username of the user.
 ### Credentials table
 The credentials table, on the other hand, is used for storing credentials. The table is currently storing id, credential name, username, and site in plaintext. Passwords are stored encrypted.

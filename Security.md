@@ -18,7 +18,7 @@ Tested authenticator apps that work:
 ### Passwords protection
 * AES256
 ### Memory protection
-* ChaCha20 (TBD)
+* ChaCha20 
 ### Secrets
 #### Secret keys
 Secrets used for hashing and encryption are stored via keyring. [Keyring](https://pypi.org/project/keyring/) is a python library that stores credentials securely in an encrypted file. This file uses the user's account login password for encryption. Thus, the file gets unlocked when the user is logged in to the workstation.
